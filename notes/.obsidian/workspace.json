@@ -1,0 +1,261 @@
+{
+  "main": {
+    "id": "acd680a9437de92a",
+    "type": "split",
+    "children": [
+      {
+        "id": "14d988e3bd9b1878",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5c25a2fdaa7fedb7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "JS/6. Arrays.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "6. Arrays"
+            }
+          },
+          {
+            "id": "5ec1043ad03aada9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "7. Classes.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "7. Classes"
+            }
+          },
+          {
+            "id": "600b1e6434a1671d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Json.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Json"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "379d2e796a158e99",
+    "type": "split",
+    "children": [
+      {
+        "id": "b9a88ccb877b5207",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ace8e9ede92b897f",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "56972fbeeb6edb00",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "03dfe43f61142e97",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 245.5078125,
+    "collapsed": true
+  },
+  "right": {
+    "id": "9ce2a28193e94489",
+    "type": "split",
+    "children": [
+      {
+        "id": "62e088ebcbf7eaf9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "60d25000305c73d7",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Version Control/Version Control.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Version Control"
+            }
+          },
+          {
+            "id": "b00704e32be60ba1",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Version Control/Version Control.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Version Control"
+            }
+          },
+          {
+            "id": "21261dfa0b7bde8d",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "a7a1bf72bd9e1d24",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "21adf4b52eb99fb0",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Version Control/Version Control.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Version Control"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "600b1e6434a1671d",
+  "lastOpenFiles": [
+    "7. Classes.md",
+    "Json.md",
+    "JS/6. Arrays.md",
+    "JS/5. Objects in js.md",
+    "JS/3. Functions in js.md",
+    "JS/2. Data Types in js.md",
+    "Pasted image 20260320115426.png",
+    "JS/1. JavaScript.md",
+    "JS/Untitled.md",
+    "JS/4. Inheritance.md",
+    "JS",
+    "HTML/13. flex and grid.md",
+    "HTML/12. advance css.md",
+    "Settimeout.md",
+    "HTML/Images/Pasted image 20260318121754.png",
+    "HTML/10. Css selectors.md",
+    "HTML/11. psudo classes.md",
+    "HTML/Images/Pasted image 20260316112730.png",
+    "HTML/Images/Pasted image 20260316111502.png",
+    "Prompt Strings.md",
+    "HTML/Images/Pasted image 20260316105716.png",
+    "HTML/Images/Pasted image 20260316104423.png",
+    "HTML/7. Pagination.md",
+    "HTML/Images/Pasted image 20260313102203.png",
+    "HTML/9. Forms.md",
+    "HTML/8. images,videos.md",
+    "HTML/6. Table in HTML.md",
+    "HTML/Images/Pasted image 20260313144934.png",
+    "HTML/2. css class2.md",
+    "HTML/Images/Pasted image 20260313112142.png",
+    "Linux Hardware Information Commands - Exam Prep Guide.md",
+    "HTML/Images",
+    "sed.md",
+    "HTML/5. Lists.md",
+    "HTML/4.Box model css.md",
+    "HTML/3. Fonts.md",
+    "HTML/1. H1,p,div class1.md",
+    "HTML",
+    "DSA",
+    "MySQL",
+    "Untitled.canvas",
+    "Version Control"
+  ]
+}
